@@ -1,0 +1,77 @@
+# Merhaba, ben Azmi Ulaş 👋
+### İş Sistemleri Geliştiricisi | Operasyonel Otomasyon & Otelcilik Teknolojileri Uzmanı
+
+📍 **İstanbul, Türkiye** | 💼 [LinkedIn](https://linkedin.com) | 📧 [azmiulas@gmail.com](mailto:azmiulas@gmail.com)
+
+---
+
+### 🚀 Hakkımda
+
+İşletme lisans (BBA) derecesine ve otelcilik yönetimi, kurumsal bankacılık ile finansal denetim alanlarında **15 yılı aşkın çok yönlü deneyime** sahip, sonuç odaklı bir **İş Sistemleri ve Operasyon Uzmanıyım**.
+
+Gerçek dünyadaki operasyonel darboğazları; **Python, SQLite, Excel VBA/Makrolar ve yapay zeka destekli iş akışları** kullanarak özel yazılım çözümlerine dönüştürüyorum. Kurumsal otel yönetim sistemleri (PMS) konusundaki derin saha uzmanlığımı Linux/SSH bulut altyapı yönetimi ve yapay zeka model değerlendirme çalışmalarıyla birleştirerek manuel raporlama hatalarını ortadan kaldıran pratik araçlar geliştiriyorum.
+
+- 🔭 **Güncel Proje:** [OTELSYS](https://github.com) — Uçtan uca masaüstü Otel Yönetim Sistemi (PMS)
+- 🤖 **Yapay Zeka & Ar-Ge:** Outlier AI bünyesinde Büyük Dil Modelleri (LLM) değerlendirme ve eğitimi, otomatik mesajlaşma iş akışları ve bulut sunucu yönetimi
+- 📚 **Yayınlanmış Çeviri:** Uluslararası çok satan *Duygusal Zeka 2.0 (Emotional Intelligence 2.0)* kitabının Türkçe çevirmeni
+
+---
+
+### 🛠️ Teknik Yetkinlikler
+
+- **Programlama & Veritabanları:** Python (Tkinter GUI, Modüler Mimari, Yapay Zeka Destekli Geliştirme), SQLite (İlişkisel Veritabanı Tasarımı, SQL Sorguları, Veri Normalizasyonu), Excel VBA & Makrolar, REST API Entegrasyonu
+- **Veri Yönetimi & Otomasyon:** İleri Düzey Excel (Çok Sayfalı Finansal Modelleme, Otomatik KDV & Çoklu Döviz Hesaplamaları, Veri Doğrulama), İş Akışı Otomasyonu, İş Süreçleri Analizi, Teknik Dokümantasyon
+- **Sistem & Bulut Altyapısı:** Linux (Ubuntu), SSH Uzak Sunucu Yönetimi (Termius), Bulut Barındırma (Vultr, Oracle Cloud), Git, GitHub, GitHub Codespaces
+- **Yapay Zeka:** İstem Mühendisliği (Prompt Engineering), Yapay Zeka Destekli Yazılım Geliştirme, Yapay Zeka Model Değerlendirme & Eğitimi (Outlier AI), Doğal Dil İş Akışı Tasarımı
+- **Otelcilik & Kurumsal Sistemler:** Opera PMS, Opera Cloud, Protel, Amadeus iHotelier, OTA Sync, Kanal Yönetimi (Channel Management), Gece Denetimi (Night Audit) & Gelir Kontrolü
+
+---
+
+### 📂 Öne Çıkan Projeler & Ürün Geliştirme
+
+#### 🏨 [OTELSYS – Masaüstü Otel Yönetim Sistemi (PMS)](https://github.com)
+`Python` `Tkinter` `SQLite` `pycountry` `tkcalendar`
+- Ön büro, rezervasyon, kat hizmetleri (housekeeping) ve muhasebe iş akışlarını dijitalleştirmek amacıyla sıfırdan uçtan uca masaüstü otel yönetim uygulaması tasarlandı ve geliştirildi.
+- Misafir profilleri, çoklu misafir kayıtları, giriş/çıkış takvimleri, oda envanteri, ödeme defterleri ve departman harcamalarını birincil/yabancı anahtarlar ve SQL `JOIN` sorgularıyla birbirine bağlayan normalize edilmiş ilişkisel veritabanı mimarisi (`rezervasyonlar.db`, `users.db`) kuruldu.
+- Sağ tık operasyonel bağlam menülerine sahip, renk kodlu etkileşimli oda rafı (room rack) ve kat bazlı durum kontrol paneli (*Temiz, Kirli, DND, Bloke, Servis Dışı*) geliştirildi.
+- Çoklu para birimiyle ödeme ve harcama işleme modülleri (**TL, EUR, USD, GBP**), uyruk bazlı dinamik pasaport doğrulaması ve otomatik gün sonu (night-audit) kontrol listeleri entegre edildi.
+
+#### 📊 Kurumsal Operasyonel ve Finansal Otomasyon Paketi
+`Excel VBA` `Makrolar` `Finansal Modelleme`
+- **Otomatik Gider ve Fiş Takip Sistemi:** Üç ayrı ticari işletme için dosya adından otomatik tarih ayrıştırma, tek haneli gün girişini tamamlama, dinamik satır oluşturma ve otomatik KDV hariç hesaplama (**%1, %10, %20** vergi oranları) özelliklerine sahip, kullanıcı kılavuzuyla desteklenen makro tabanlı finansal çalışma kitapları geliştirildi.
+- **Dijital Gece Denetimi (Night Audit) ve Vardiya Kayıt Defteri:** Günlük doluluk metriklerini, çok kanallı OTA kontenjanlarını (*Booking.com, Expedia, Hotelbeds*), döviz kuru takibini, yasal emniyet bildirim (**KBS**) uyumluluğunu ve standart vardiya devir teslimlerini yöneten çok sekmeli operasyonel kontrol sistemi tasarlandı.
+- **Departman ve İK Takip Araçları:** Kat bazlı housekeeping ve tekstil envanter panoları, personel devam çizelgeleri ve çoklu döviz kasa mutabakat devir formları oluşturuldu.
+
+#### 🤖 Yapay Zeka Otomasyonu, Bulut & Ar-Ge Çalışmaları
+`Linux/Ubuntu` `SSH` `Oracle Cloud` `Vultr` `REST API` `LLM`
+- **WhatsApp Yapay Zeka İletişim Asistanı:** Çevrimdışı saatlerde sohbet bağlamını analiz edip kişiselleştirilmiş yanıtlar üreten, Gemini AI tabanlı otomatik mesajlaşma iş akışı tasarlandı.
+- **Yapay Zeka Model Değerlendirme (Outlier AI):** Büyük Dil Modellerinin (LLM) mantıksal akıl yürütme, dil doğruluğu ve kod üretim kalitesini artırmak amacıyla uzman değerlendirmeleri gerçekleştirildi.
+- **Bulut & API Dağıtımları:** Vultr ve Oracle Cloud üzerinde Ubuntu VPS sunucuları Termius SSH aracılığıyla yapılandırıldı ve yönetildi; iş piyasası verilerini toplamak için Adzuna Developer API entegrasyonu yapıldı.
+- **Mobil İş Akışı Otomasyonu:** Coğrafi konum, ağ durumu ve Bluetooth bağlantısı ile tetiklenen koşullu cihaz otomasyon rutinleri (*Android Modlar ve Rutinler*) geliştirildi.
+
+---
+
+### 💼 Profesyonel Deneyim
+
+- **Gece Müdürü / Gece Denetmeni (Night Auditor) / Ön Büro Süpervizörü** *(2011 – Günümüz)*  
+  *Aston Hotel Taksim, Upsuites Hotel, Hotel Komana, Divan, DoubleTree by Hilton, Continental Hotels, Cheya Hotels & Residences — İstanbul, Türkiye*  
+  Lüks ve butik otel işletmelerinde 7/24 ön büro operasyonlarını, VIP misafir ilişkilerini, LQA standartlarına uygun açılış öncesi (pre-opening) kurulum süreçlerini, gün sonu finansal mutabakatlarını (Night Audit), çoklu döviz kasa kontrollerini ve OTA komisyon denetimlerini yönettim.
+
+- **Kurumsal Bankacılık Operasyon Uzmanı** *(Aralık 2007 – Ekim 2011)*  
+  *ING Bank Türkiye — İstanbul, Türkiye*  
+  Bankacılık mevzuatına tam uyum içinde kurumsal bankacılık operasyonel işlemlerini, finansal risk değerlendirmelerini ve kurumsal müşteri portföyü süreçlerini yönettim.
+
+---
+
+### 🎓 Eğitim, Sertifikalar & Yayınlar
+
+- **İşletme Lisans Derecesi (BBA)** — Bolu Abant İzzet Baysal Üniversitesi *(Bolu, Türkiye)*
+- **Veri Bilimi & Makine Öğrenmesi Çalışmaları** — Kaggle *(Pratik veri seti analizi ve Python notebook geliştirme)*
+- **Yapay Zeka Uzmanlık Müfredatı** — Coursiv AI *(Uygulamalı yapay zeka iş akışları ve istem mühendisliği)*
+- **Yayın / Çeviri:** Travis Bradberry'nin *Emotional Intelligence 2.0* (*Duygusal Zeka 2.0*) kitabının Türkçe Çevirmeni (*Sola Unitas Yayınları*)
+
+---
+
+### 🌐 Diller
+- **Türkçe:** Anadil
+- **İngilizce:** İleri Düzey / Akıcı Profesyonel ve Teknik Yetkinlik
